@@ -55,6 +55,7 @@ console.log(sport["type"]); // Output: racket sport
 Next we will show you how you can update the value of any property or add new ones to an object, and as an example we will use our object called ***sport***.
 
 * Updating an existing property
+
 You just type your object name followed by a dot plus the name of the key you want to update and after the equal sign ***(=)***  you add the new value.
 
 ```javascript
