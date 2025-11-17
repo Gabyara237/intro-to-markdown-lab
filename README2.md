@@ -76,4 +76,4 @@ delete sport.courtSize;
 ```
 
 
-For more information on objects and how they are used in JS, check out the MDN docs https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects.
+For more information on objects and how they are used in JS, check out the [MDN docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects).
