@@ -1,0 +1,66 @@
+How to create, access and modify an object in JavaScript
+
+One of the most important data structures in JavaScript is the object, they allow us to store information in a structured way using key-value pairs. Learn by example how to create, access and modify objects with this short tutorial. 
+
+What is an object in JavaScript?
+An object in JavaScript is a collection of properties where each property has a key and a value.
+
+How to create an object
+
+The most common way to create an object in Javascript is to use an object literal, which consists of writing curly braces {} and inside it adding the properties.
+
+Now we are going to create an object called sport 
+
+const sport = {
+name: ‘badminton’,
+type: ‘racket sport’,
+courtSize: "13.4m x 5.18m",
+players: 2,
+equipment: [‘racquet’, “shuttlecock”, ‘net’]
+};
+
+In an object literal:
+
+Each line is a property
+The word before the colon (name, type, courtSize, players, equipment) is the key
+The value after the colon is the value
+Properties are separated by commas
+
+
+How to access object properties
+
+There are two ways to access the properties of an object:
+
+Dot notation 
+console.log(sport.name);  // Output: badminton
+console.log(sport.players);  // Output: 2
+
+Bracket notation 
+console.log(sport['type']); // Output: racket sport
+
+Tip: Bracket Notation is very useful for accessing dynamic keys.
+
+How to modify an object
+
+Next we will show you how you can update the value of any property or add new ones to an object, and as an example we will use our object called sport.
+
+Updating an existing property
+You just type your object name followed by a dot plus the name of the key you want to update and after the = sign you add the new value 
+
+sport.players = 4;   // Doubles modality
+sport.name = "Badminton";
+
+
+Adding a new property
+
+In this case you type your object name followed by a dot plus the name of the new key you want to add to the object and after the = sign you add the value you want to assign to it. 
+
+sport.olympicSport = true;
+
+Deleting a property
+To delete a property you type the reserved word delete followed by the object name, dot and key. 
+
+delete sport.courtSize;
+
+
+For more information on objects and how they are used in JS, check out the MDN docs https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects.
