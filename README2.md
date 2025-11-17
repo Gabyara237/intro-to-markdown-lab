@@ -1,5 +1,7 @@
 # How to create, access and modify an object in JavaScript
 
+![Laptop open on a table showing code, with a small plant next to it](https://images.unsplash.com/photo-1546464033-5b15cf1168f1?q=80&w=2762&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)
+
 One of the most important data structures in JavaScript is the object, they allow us to store information in a structured way using **key-value** pairs. Learn by example how to create, access and modify objects with this short tutorial. 
 
 ## 1. What is an object in JavaScript?
@@ -69,6 +71,7 @@ sport.olympicSport = true;
 ```
 
 * Deleting a property
+
 To delete a property you type the reserved word ***delete*** followed by the object name, dot and key. 
 
 ``` javascript
