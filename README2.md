@@ -46,7 +46,7 @@ console.log(sport.players);  // Output: 2
 console.log(sport['type']); // Output: racket sport
 ```
 
-Tip: Bracket Notation is very useful for accessing dynamic keys.
+> Tip: Bracket Notation is very useful for accessing dynamic keys.
 
 ## 4. How to modify an object
 
