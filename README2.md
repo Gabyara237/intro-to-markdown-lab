@@ -1,11 +1,11 @@
-How to create, access and modify an object in JavaScript
+# How to create, access and modify an object in JavaScript
 
 One of the most important data structures in JavaScript is the object, they allow us to store information in a structured way using key-value pairs. Learn by example how to create, access and modify objects with this short tutorial. 
 
-What is an object in JavaScript?
+## What is an object in JavaScript?
 An object in JavaScript is a collection of properties where each property has a key and a value.
 
-How to create an object
+## How to create an object
 
 The most common way to create an object in Javascript is to use an object literal, which consists of writing curly braces {} and inside it adding the properties.
 
@@ -27,7 +27,7 @@ The value after the colon is the value
 Properties are separated by commas
 
 
-How to access object properties
+## How to access object properties
 
 There are two ways to access the properties of an object:
 
@@ -40,7 +40,7 @@ console.log(sport['type']); // Output: racket sport
 
 Tip: Bracket Notation is very useful for accessing dynamic keys.
 
-How to modify an object
+## How to modify an object
 
 Next we will show you how you can update the value of any property or add new ones to an object, and as an example we will use our object called sport.
 
